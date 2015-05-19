@@ -24,7 +24,7 @@ In Hard Mode, axles are suddenly a challenge. You can't just plonk down an axle 
 * Kenaf Rope```*****``` (t2):		300 durability, 0 oxidizability, 1 resistance, 10 hardness
 * Iron-Woven Kenaf Rope```*****``` (t2):
 5000 durability, 0 oxidizability, 1 resistance, 10 hardness
-* Graphene```*****``` (t3):		∞ durability, 0 oxidizability, 2 resistance, 20 hardness
+* Graphene```*****``` (t3):		∞ durability, 0 oxidizability, 1 resistance, 20 hardness
 
 ### Magical Axles ###
 * Thaumium ```[TC]``` (t2):		500 durability, 50 oxidizability, 7 resistance, 10 hardness
@@ -41,7 +41,6 @@ The Terrasteel axle can absorb mana from nearby pools, like a flower, and repair
 ```****``` Quartz axles will light up as they turn, another piezoelectric property.  
 ```*****``` Ropes, the Elemental axle, and Graphene sheets, will not be affected by gravity stress, and will break as though they had 0 hardness.  
 
-
 # Repairs #
 
 If your axle isn't magical or graphene, it's going to break eventually. If it's metal, optics ends up being your answer. Focusing a beam of at least red-frequency heat on the axle will cause it, and all metal axles for 5 blocks connected to it, to fuse back together. This will repair them by 100 durability/s but increase their resistance for half a minute by 5.  
@@ -51,7 +50,6 @@ If it's a slime or a dust, such as redstone, slime, or netherrack, you can simpl
 Stone-type materials, such as flint, quartz, or obsidian, are also restored by optics. Focus a green or blue-frequency heat laser on such an axle, and it will start to soften a little bit, making it nearly impossible to transfer energy through it. However, it will repair at 10 durability/s during this time.  
 
 Crystal, bone, wooden, and rope axles cannot be restored, only replaced.
-
 
 # Material Attributes #
 
@@ -67,12 +65,28 @@ Gravity affects durability as well; the more axles you have in a line, and the h
 
 # Axle Upgrades #
 
-Kenaf Oil, obviously, acts as a lubricant. If you coat an axle in it (this can be done with one axle per bucket, or 8 per bucket), that axle will lose 3 resistance. This cannot drop an axle's resistance to 0.  
+Kenaf Oil, obviously, acts as a lubricant. If you coat an axle in it (this can be done with one axle per bucket, or 8 per bucket), that axle will lose 3 resistance. This cannot drop an axle's resistance to 0. This will not apply to Graphene.  
 
-Sticky Messes act as glue, keeping the axle in one piece. You can combine an unlubricated axle with a sticky mess to get an axle with 50% more durability, but 5 more resistance as well.  
+Sticky Messes act as glue, keeping the axle in one piece. You can combine an unlubricated axle with a sticky mess to get an axle with 50% more durability, but 5 more resistance as well. This cannot be applied to Graphene.  
 
-```[A]``` Rubbing Chromium Fillings onto an axle will reduce its oxidizability to 1, making it last far longer than it would normally.
+```[A]``` Rubbing Chromium Fillings onto an axle will reduce its oxidizability to 1, making it last far longer than it would normally. This cannot be applied to Graphene.
 
-```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will reduce the resistance by 1 and increase the hardness by 1 for each shard, but will make the axle require 5 CV of each shard type that's strapped on to make it turn. This cannot be applied to Ropes. This also cannot reduce an axle's resistance below 1.
+```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will reduce the resistance by 1 and increase the hardness by 1 for each shard, but will make the axle require 5 CV of each shard type that's strapped on to make it turn. This cannot be applied to Ropes or Graphene. This also cannot reduce an axle's resistance below 1.
 
 
+# Axle Crafting #
+
+At the first tier, axles are simple to craft. Minerals are bound in string, and everything else is bound in wood. However, you can bind wood in finer materials, such as string or leather hide, to make a better axle.  
+The crafting recipe for t1 axles goes as such:  
+   `B B`  
+   `MMM`  
+   `B B`  
+B is the binding material, and M is the shaft material.  
+
+At the second tier, things get a little harder. Kenaf rope must be the binding material, as nothing else is quite strong enough. Kenaf Rope itself must be bound with Iron. Iron-Woven Kenaf Rope is the only exceptional recipe. It is crafted like so:
+   `BIB`  
+   `MMM`  
+   `BIB`  
+B is the binding, iron. M is the shaft material, Kenaf Rope. I is Iron Coil, a product of your optics research.  
+
+Graphene is crafted much more interestingly. To begin with, you must put a diamond in a chamber of glass, so no gas can escape. You must then blast it with an ultraviolet and infrared laser simultaneously, which will sublimate the diamond. Then, after a second or two, you can take out the graphite that formed on the top of the glass chamber. Now, you must set it on an Etching Table, and let the laser cut through the graphite sheet, leaving a single sheet of Graphene. This doesn't need to be bound; a line of three graphene will do the trick, making an axle that can't connect to any other axles, but can transfer energy almost seamlessly. 
