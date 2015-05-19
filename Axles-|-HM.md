@@ -83,7 +83,7 @@ The crafting recipe for t1 axles goes as such:
    `B B`  
 B is the binding material, and M is the shaft material.  
 
-At the second tier, things get a little harder. Kenaf rope must be the binding material, as nothing else is quite strong enough. Kenaf Rope itself must be bound with Iron. Iron-Woven Kenaf Rope is the only exceptional recipe. It is crafted like so:
+At the second tier, things get a little harder. Kenaf rope must be the binding material, as nothing else is quite strong enough. Kenaf Rope itself must be bound with Iron. Iron-Woven Kenaf Rope is the only exceptional recipe. It is crafted like so:  
    `BIB`  
    `MMM`  
    `BIB`  
