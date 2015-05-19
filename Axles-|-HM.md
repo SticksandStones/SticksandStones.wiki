@@ -62,6 +62,7 @@ Resistance is how much torque the material will take off per whole-axle connecti
 Hardness is how much torque a material can take. If the torque is greater than the material's hardness, the axle will take damage at 100 durability/s, and will break quite quickly. Hardness also determines the backlash when a material shatters; the higher the hardness, the farther you can be before you start to take damage, and the higher the damage dealt. Like a splash potion, the axle will harm players closest to the blast first, but unlike a potion, it will not harm through walls. Axle explosions can destroy glass.  
 
 Gravity affects durability as well; the more axles you have in a line, and the higher up they are, the more damage the axle will take. The only axles immune to this are Ropes, the Elemental axle, and Graphene sheets.
+Gravity also affects resistance. If you try to transfer energy upwards without Graphene, it will increase the resistance of the axle by 10, meaning that it's far easier to keep your production skywards.
 
 # Axle Upgrades #
 
