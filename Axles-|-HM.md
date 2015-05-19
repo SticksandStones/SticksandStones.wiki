@@ -5,32 +5,32 @@ In Hard Mode, axles are suddenly a challenge. You can't just plonk down an axle 
 
 * Wood (t1):			100 durability, 0 oxidizability, 2 resistance, 2 hardness
 * Stone (t1): 			200 durability, 1 oxidizability, 5 resistance, 0 hardness
-* Flint* (t1):			64 durability, 0 oxidizability, 1 resistance, 3 hardness
-* Redstone** (t1):		100 durability, 0 oxidizability, 1 resistance, 10 hardness
+* Flint```*``` (t1):			64 durability, 0 oxidizability, 1 resistance, 3 hardness
+* Redstone```**``` (t1):		100 durability, 0 oxidizability, 1 resistance, 10 hardness
 * Iron (t2): 			500 durability, 50 oxidizability, 7 resistance, 10 hardness
 * Diamond (t2): 		1000 durability, 0 oxidizability, 10 resistance, 20 hardness
-* Bedrock*** (N/A):		∞ durability, 0 oxidizability, 0 resistance, ∞ hardness
-* Reed Rope* (t1):		75 durability, 0 oxidizability, 1 resistance, 1 hardness
+* Bedrock```***``` (N/A):		∞ durability, 0 oxidizability, 0 resistance, ∞ hardness
+* Reed Rope```*****``` (t1):	75 durability, 0 oxidizability, 1 resistance, 1 hardness
 * Hide-Banded Wood (t1):	100 durability, 2 oxidizability, 0 resistance, 2 hardness
 * Silk-Banded Wood (t1):	100 durability, 0 oxidizability, 1 resistance, 2 hardness
 * Netherrack (t1):		200 durability, 0 oxidizability, 3 resistance, 0 hardness
 * End Stone (t1):		200 durability, 0 oxidizability, 2 resistance, 0 hardness
-* Quartz**** (t1):		100 durability, 0 oxidizability, 1 resistance, 2 hardness
+* Quartz```****``` (t1):		100 durability, 0 oxidizability, 1 resistance, 2 hardness
 * Slime (t1):			∞ durability, 0 oxidizability, 10 resistance, 0 hardness
 * Bone (t1):			100 durability, 0 oxidizability, 1 resistance, 2 hardness
 * Gold (t1):			50 durability, 1 oxidizability, 0 resistance, 0 hardness
 * Emerald (t2): 		1000 durability, 0 oxidizability, 10 resistance, 20 hardness
 * Obsidian (t2): 		2000 durability, 0 oxidizability, 10 resistance, 50 hardness
-* Kenaf Rope***** (t2):		300 durability, 0 oxidizability, 1 resistance, 10 hardness
-* Iron-Woven Kenaf Rope***** (t2):
+* Kenaf Rope```*****``` (t2):		300 durability, 0 oxidizability, 1 resistance, 10 hardness
+* Iron-Woven Kenaf Rope```*****``` (t2):
 5000 durability, 0 oxidizability, 1 resistance, 10 hardness
-* Graphene***** (t3):		∞ durability, 0 oxidizability, 2 resistance, 20 hardness
+* Graphene```*****``` (t3):		∞ durability, 0 oxidizability, 2 resistance, 20 hardness
 
 ### Magical Axles ###
 * Thaumium ```[TC]``` (t2):		500 durability, 50 oxidizability, 7 resistance, 10 hardness
 * Voidmetal ```[TC]``` (t2):		15 durability, 5 oxidizability, 5 resistance, 15 hardness
 * Terrasteel ```[B]``` (t2):		1000 durability, 0 oxidizability, 10 resistance, 20 hardness
-* Elemental***** ```[B]``` (t2):	300 durability, 0 oxidizability, 1 resistance, 10 hardness
+* Elemental```*****``` ```[B]``` (t2):	300 durability, 0 oxidizability, 1 resistance, 10 hardness
 
 The Thaumium axle can repair itself with centivis, at 1 durability/s for 5 CV of all aspects. The Voidmetal axle has a better version of this ability, at 1 durability/t. However, Voidmetal will warp any player standing near it while it turns, and any excess stress will tear it completely apart.  
 The Terrasteel axle can absorb mana from nearby pools, like a flower, and repair itself at 1 durability/t. The Elemental axle, forged from Gaia spirits, has the same effect, but also ignores gravity like the Kenaf rope it's made from.  
