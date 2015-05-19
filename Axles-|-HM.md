@@ -27,10 +27,10 @@ In Hard Mode, axles are suddenly a challenge. You can't just plonk down an axle 
 * Graphene***** (t3):		∞ durability, 0 oxidizability, 2 resistance, 20 hardness
 
 ### Magical Axles ###
-* Thaumium [TC] (t2):		500 durability, 50 oxidizability, 7 resistance, 10 hardness
-* Voidmetal [TC] (t2):		15 durability, 5 oxidizability, 5 resistance, 15 hardness
-* Terrasteel [B] (t2):		1000 durability, 0 oxidizability, 10 resistance, 20 hardness
-* Elemental***** [B] (t2):	300 durability, 0 oxidizability, 1 resistance, 10 hardness
+* Thaumium ```[TC]``` (t2):		500 durability, 50 oxidizability, 7 resistance, 10 hardness
+* Voidmetal ```[TC]``` (t2):		15 durability, 5 oxidizability, 5 resistance, 15 hardness
+* Terrasteel ```[B]``` (t2):		1000 durability, 0 oxidizability, 10 resistance, 20 hardness
+* Elemental***** ```[B]``` (t2):	300 durability, 0 oxidizability, 1 resistance, 10 hardness
 
 The Thaumium axle can repair itself with centivis, at 1 durability/s for 5 CV of all aspects. The Voidmetal axle has a better version of this ability, at 1 durability/t. However, Voidmetal will warp any player standing near it while it turns, and any excess stress will tear it completely apart.  
 The Terrasteel axle can absorb mana from nearby pools, like a flower, and repair itself at 1 durability/t. The Elemental axle, forged from Gaia spirits, has the same effect, but also ignores gravity like the Kenaf rope it's made from.  
@@ -71,8 +71,8 @@ Kenaf Oil, obviously, acts as a lubricant. If you coat an axle in it (this can b
 
 Sticky Messes act as glue, keeping the axle in one piece. You can combine an unlubricated axle with a sticky mess to get an axle with 50% more durability, but 5 more resistance as well.  
 
-[A] Rubbing Chromium Fillings onto an axle will reduce its oxidizability to 1, making it last far longer than it would normally.
+```[A]``` Rubbing Chromium Fillings onto an axle will reduce its oxidizability to 1, making it last far longer than it would normally.
 
-[TC] Strapping Shards onto an axle (up to 4) of different kinds will reduce the resistance by 1 and increase the hardness by 1, but will make the axle require 5 CV of each shard type that's strapped on to make it turn. This cannot be applied to Ropes.
+```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will reduce the resistance by 1 and increase the hardness by 1 for each shard, but will make the axle require 5 CV of each shard type that's strapped on to make it turn. This cannot be applied to Ropes. This also cannot reduce an axle's resistance below 1.
 
 
