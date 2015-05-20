@@ -16,4 +16,4 @@ Creator and Texture Artist of Sticks and Stones
 
 * **[Wire Segal](https://github.com/yrsegal)** ([Twitter](https://twitter.com/wiresegal)
 
- Wacky Wiki Writer Extraordinaire
+Wacky Wiki Writer Extraordinaire
