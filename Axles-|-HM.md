@@ -75,7 +75,7 @@ Sticky Messes act as glue, keeping the axle in one piece. You can combine an unl
 ```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will change the stats of the whole axle line, but make it require 2 CV of each aspect of shard strapped on. A balanced shard will require 10 CV of each primal.  
 An **Entropy Shard** will transform speed to torque, to the resistance of the line plus 3.  
 An **Order Shard** will increase the hardness of the line by 5.  
-A **Water Shard** will decrease the resistance of the line by 4. This can't reduce it below 0.  
+A **Water Shard** will decrease the resistance of the line by 2. This can't reduce it below 0.  
 A **Fire Shard** will transform torque to speed, down to 1 speed.  
 An **Earth Shard** will suspend all oxidization along the line.  
 An **Air Shard** will negate upwards gravitational effects.  
