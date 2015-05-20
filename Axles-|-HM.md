@@ -81,7 +81,7 @@ An **Earth Shard** will suspend all oxidization along the line.
 An **Air Shard** will negate upwards gravitational effects.  
 A **Balanced Shard** will suspend all resistance damage dealt to the line of axes.  
 Sharded Axes will not turn on axle lines with Ropes or Graphene in them.  
-If you don't provide CV to a Sharded Axle the line will not turn.  
+If you don't provide CV to a Sharded Axle the line will not turn. However, the axle will not try to use CV if you're not passing it torque.   
 You can't have more than one Sharded Axle on a line at a time.  
 
 
