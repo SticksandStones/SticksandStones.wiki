@@ -10,7 +10,7 @@ Creator and Texture Artist of Sticks and Stones
 
 * **[Modmuss50](https://github.com/modmuss50)** ([Twitter](https://twitter.com/modmuss50))
 
-* **[Azhdev](https://github.com/Azhdev)** ([Twitter](https://twitter.com/azhdev), [Azhdev](http://forum.feed-the-beast.com/members/azhdev.148644/)
+* **[Azhdev](https://github.com/Azhdev)** ([Twitter](https://twitter.com/azhdev), [FTB Forums](http://forum.feed-the-beast.com/members/azhdev.148644/)
 
 * **[Way2muchnoise](https://github.com/way2muchnoise)** ([Twitter](https://twitter.com/way2muchnoise), [FTB Forums](http://forum.feed-the-beast.com/members/way2muchnoise.116984/))
 
