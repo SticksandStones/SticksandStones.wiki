@@ -70,7 +70,7 @@ Kenaf Oil, obviously, acts as a lubricant. If you coat an axle in it (this can b
 
 Sticky Messes act as glue, keeping the axle in one piece. You can combine an unlubricated axle with a sticky mess to get an axle with 50% more durability, but 5 more resistance as well. This cannot be applied to Graphene.  
 
-```[A]``` Rubbing Chromium Fillings onto an axle will reduce its oxidizability to 1, making it last far longer than it would normally. This cannot be applied to Graphene.
+```[A]``` Rubbing Chromium Fillings onto an axle will reduce its oxidizability to 1, making it last far longer than it would normally. This cannot be applied to Graphene or Ropes.
 
 ```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will reduce the resistance of the whole line by 1 and increase the hardness of the line by 1 for each shard, but will make the axle require 5 CV of each shard type that's strapped on to make it turn. This will also negate upwards gravitational effects. This cannot be applied to axles with Ropes or Graphene in the line. This also cannot reduce an axle's resistance below 1. You can't have more than one Sharded Axle on a line at a time.
 
