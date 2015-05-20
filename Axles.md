@@ -13,7 +13,7 @@ Axles are the simplest form of mechanical energy transfer. They come in a few va
 You may not have more than one type of axle in a line. The exceptions are Flint, Redstone and Quartz, of which you can have one of each in any line. However, they must be bound to another axle to turn.
 
 `*` Flint axles will start a fire below them when connected to an iron axle, and turning with at least 2 torque.  
-`**` Redstone axles will emit a signal based on how much speed they are currently rotating with, out of 20. A comparator output will give the torque, out of 20. 
+`**` Redstone axles will emit a signal based on how much speed they are currently rotating with, out of 20. A comparator output will give the torque, out of 20.  
 ```***``` Quartz axles will light up as they turn, a piezoelectric property. The light level is equal to the torque; 15 torque is maximum light, and 0 is no light.   
 `****` Bedrock axles can only be obtained in creative mode, and have no crafting recipe.  
 
