@@ -35,10 +35,10 @@ In Hard Mode, axles are suddenly a challenge. You can't just plonk down an axle 
 The Thaumium axle can repair itself with centivis, at 1 durability/s for 5 CV of all aspects. The Voidmetal axle has a better version of this ability, at 1 durability/t. However, Voidmetal will warp any player standing near it while it turns, and any excess stress will tear it completely apart.  
 The Terrasteel axle can absorb mana from nearby pools, like a flower, and repair itself at 1 durability/t. The Elemental axle, forged from Gaia spirits, has the same effect, but also ignores gravity like the Kenaf rope it's made from.  
 
-```*``` Flint axles will start a fire below them when connected to an iron axle, and turning with at least low torque.  
-```**``` Redstone axles will emit a signal based on how much power they are currently rotating with.  
+```*``` Flint axles will start a fire below them when connected to an iron axle, and turning with at least 2 torque.  
+```**``` Redstone axles will emit a signal based on how much speed they are currently rotating with, out of 20. A comparator output will give the torque, out of 20.  
 ```***``` Bedrock axles can only be obtained in creative mode, and have no crafting recipe. They are also not affected by gravity stress.  
-```****``` Quartz axles will light up as they turn, another piezoelectric property.  
+```****``` Quartz axles will light up as they turn, a piezoelectric property. The light level is equal to the torque; 15 torque is maximum light, and 0 is no light.  
 ```*****``` Ropes, the Elemental axle, and Graphene sheets, will not be affected by gravity stress, and will break as though they had 0 hardness.  
 
 # Repairs #
