@@ -32,7 +32,7 @@ In Hard Mode, axles are suddenly a challenge. You can't just plonk down an axle 
 * Terrasteel ```[B]``` (t2):		1000 durability, 0 oxidizability, 10 resistance, 20 hardness
 * Elemental```*****``` ```[B]``` (t2):	300 durability, 0 oxidizability, 1 resistance, 10 hardness
 
-The Thaumium axle can repair itself with centivis, at 1 durability/s for 5 CV of all aspects. The Voidmetal axle has a better version of this ability, at 1 durability/t. However, Voidmetal will warp any player standing near it while it turns, and any excess stress will tear it completely apart.  
+The Thaumium axle can repair itself with centivis, at 1 durability/s for 5 CV of all aspects. The Voidmetal axle will repair itself at 1 durability/s without CV, and with 5 CV of all aspects, at 1 durability/t. However, Voidmetal will warp any player standing near it while it turns, and any excess stress will tear it completely apart.  
 The Terrasteel axle can absorb mana from nearby pools, like a flower, and repair itself at 1 durability/t. The Elemental axle, forged from Gaia spirits, has the same effect, but also ignores gravity like the Kenaf rope it's made from.  
 
 ```*``` Flint axles will start a fire below them when connected to an iron axle, and turning with at least 2 torque.  
