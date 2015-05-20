@@ -1,4 +1,4 @@
-[Axles] are only the beginning of the transfer methods of mechanical energy.
+[Axles](https://github.com/SticksandStones/SticksandStones/wiki/Axles) are only the beginning of the transfer methods of mechanical energy.
 
 # Transfer Methods #
 ## Pulleys ##
