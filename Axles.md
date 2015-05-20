@@ -20,7 +20,7 @@ Bearing is how much torque the axle can take. If you try to run more than that t
 You can only have axles that are made of the same material all the way through. Otherwise, the axle won't turn.  
 
 ## Crafting ##
-Axles are crafted simply.
+Axles are crafted simply.  
     `B B`  
     `MMM`  
     `B B`  
