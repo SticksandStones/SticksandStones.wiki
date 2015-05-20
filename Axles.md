@@ -3,11 +3,13 @@ Axles are the simplest form of mechanical energy transfer. They come in a few va
 # Axles #
 * Wood (t1): 2 resistance, 2 bearing
 * Stone (t1): 0 resistance, 0 bearing
-* Flint`*` (t1): 1 resistance, 3 bearing
-* Redstone`**` (t1): 1 resistance, 5 bearing
+* Flint`*` (t1): N/A resistance, N/A bearing
+* Redstone`**` (t1): N/A resistance, N/A bearing
 * Iron (t2): 2 resistance, 10 bearing
 * Diamond (t2): 3 resistance, 20 bearing
 * Bedrock`***` (N/A): 0 resistance, ∞ bearing
+
+You may not have more than one type of axle in a line. The exceptions are Flint and Redstone, of which you can have one of each in any line. However, they must be bound to another axle to turn.
 
 `*` Flint axles will start a fire below them when connected to an iron axle, and turning with at least 2 torque.  
 `**` Redstone axles will emit a signal based on how much speed they are currently rotating with, out of 20. A comparator output will give the torque, out of 20.  
