@@ -77,10 +77,11 @@ An **Entropy Shard** will transform speed to torque, to the resistance of the li
 An **Order Shard** will increase the hardness of the line by 5.  
 A **Water Shard** will decrease the resistance of the line by 4. This can't reduce it below 0.  
 A **Fire Shard** will transform torque to speed, down to 1 speed.  
-An **Earth Shard** will decrease the oxidizability of all oxidizable axes in the line to 1.  
+An **Earth Shard** will suspend all oxidization along the line.  
 An **Air Shard** will negate upwards gravitational effects.  
-A **Balanced Shard** will suspend all damage dealt to the line of axes.  
+A **Balanced Shard** will suspend all resistance damage dealt to the line of axes.  
 Sharded Axes will not turn on axle lines with Ropes or Graphene in them.  
+If you don't provide CV to a Sharded Axle the line will not turn.  
 You can't have more than one Sharded Axle on a line at a time.  
 
 
