@@ -62,7 +62,7 @@ Resistance is how much torque the material will take off per whole-axle connecti
 Hardness is how much torque a material can take. If the torque is greater than the material's hardness, the axle will take damage at 100 durability/s, and will break quite quickly. Hardness also determines the backlash when a material shatters; the higher the hardness, the farther you can be before you start to take damage, and the higher the damage dealt. Like a splash potion, the axle will harm players closest to the blast first, but unlike a potion, it will not harm through walls. Axle explosions can destroy glass.  
 
 Gravity affects durability as well; the more axles you have in a line, and the higher up they are, the more damage the axle will take. The only axles immune to this are Ropes, the Elemental axle, and Graphene sheets.
-Gravity also affects resistance. If you try to transfer energy upwards without Graphene, it will increase the resistance of the axle by 10, meaning that it's far easier to keep your production skywards.
+Gravity also affects resistance. If you try to transfer energy upwards without Graphene or a Sharded Axle, it will increase the resistance of the axle by 10, meaning that it's far easier to keep your production skywards.
 
 # Axle Upgrades #
 
@@ -72,7 +72,7 @@ Sticky Messes act as glue, keeping the axle in one piece. You can combine an unl
 
 ```[A]``` Rubbing Chromium Fillings onto an axle will reduce its oxidizability to 1, making it last far longer than it would normally. This cannot be applied to Graphene.
 
-```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will reduce the resistance of the whole line by 1 and increase the hardness of the line by 1 for each shard, but will make the axle require 5 CV of each shard type that's strapped on to make it turn. This cannot be applied to axles with Ropes or Graphene in the line. This also cannot reduce an axle's resistance below 1. You can't have more than one Sharded Axle on a line at a time.
+```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will reduce the resistance of the whole line by 1 and increase the hardness of the line by 1 for each shard, but will make the axle require 5 CV of each shard type that's strapped on to make it turn. This will also negate upwards gravitational effects. This cannot be applied to axles with Ropes or Graphene in the line. This also cannot reduce an axle's resistance below 1. You can't have more than one Sharded Axle on a line at a time.
 
 
 # Axle Crafting #
