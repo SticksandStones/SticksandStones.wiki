@@ -72,7 +72,7 @@ Sticky Messes act as glue, keeping the axle in one piece. You can combine an unl
 
 ```[A]``` Rubbing Chromium Fillings onto an axle will reduce its oxidizability to 1, making it last far longer than it would normally. This cannot be applied to Graphene or Ropes.
 
-```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will change the stats of the whole axle line, but make it require 2 CV of each aspect of shard strapped on. A balanced shard will require 10 CV of each primal.  
+```[TC]``` Strapping Shards onto a Thaumium axle with Kenaf Rope (up to 4, of different kinds) will create a Sharded Axle. These change the stats of the whole axle line, but make the line require 2 CV of each aspect of shard strapped on. A balanced shard will require 10 CV of each primal instead.  
 An **Entropy Shard** will transform speed to torque, to the resistance of the line plus 3.  
 An **Order Shard** will increase the hardness of the line by 5.  
 A **Water Shard** will decrease the resistance of the line by 2. This can't reduce it below 0.  
