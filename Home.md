@@ -14,4 +14,5 @@ Here are the Members of the S&S Team:
 * **[Way2muchnoise](https://github.com/way2muchnoise)** ([Twitter](https://twitter.com/way2muchnoise), [FTB Forums](http://forum.feed-the-beast.com/members/way2muchnoise.116984/))
 
 * **[Wire Segal](https://github.com/yrsegal)** ([Twitter](https://twitter.com/wiresegal)
+
  Wacky Wiki Writer Extraordinaire
