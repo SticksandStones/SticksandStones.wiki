@@ -72,7 +72,16 @@ Sticky Messes act as glue, keeping the axle in one piece. You can combine an unl
 
 ```[A]``` Rubbing Chromium Fillings onto an axle will reduce its oxidizability to 1, making it last far longer than it would normally. This cannot be applied to Graphene or Ropes.
 
-```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will reduce the resistance of the whole line by 1 and increase the hardness of the line by 1 for each shard, but will make the axle require 5 CV of each shard type that's strapped on to make it turn. This will also negate upwards gravitational effects. This cannot be applied to axles with Ropes or Graphene in the line. This also cannot reduce an axle's resistance below 1. You can't have more than one Sharded Axle on a line at a time.
+```[TC]``` Strapping Shards onto an axle with Kenaf Rope (up to 4, of different kinds) will change the stats of the whole axle line, but make it require 2 CV of each aspect of shard strapped on. A balanced shard will require 10 CV of each primal.  
+An Entropy Shard will transform speed to torque, to the resistance of the line plus 3.  
+An Order Shard will increase the hardness of the line by 5.  
+A Water Shard will decrease the resistance of the line by 4. This cannot reduce it below 0.  
+A Fire Shard will transform torque to speed, down to 1 speed.  
+An Earth Shard will decrease the oxidizability of all oxidizable axes in the line to 1.  
+An Air Shard will negate upwards gravitational effects.  
+A Balanced Shard will suspend all damage dealt to the line of axes.  
+Sharded Axes will not turn on axle lines with Ropes or Graphene in them.  
+You can't have more than one Sharded Axle on a line at a time.  
 
 
 # Axle Crafting #
