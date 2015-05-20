@@ -21,7 +21,7 @@ You can only have axles that are made of the same material all the way through. 
 
 ## Crafting ##
 Axles are crafted simply.
-    `B B`
-    `MMM`
-    `B B`
+    `B B`  
+    `MMM`  
+    `B B`  
 B is the binding. It's sticks for t1 axles, and Kenaf Rope for t2 axles. M is the material for the axle.
