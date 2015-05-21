@@ -45,7 +45,7 @@ The Terrasteel axle can absorb mana from nearby pools, like a flower, and repair
 
 If your axle isn't magical or graphene, it's going to break eventually. If it's metal, optics ends up being your answer. Focusing a beam of at least red-frequency heat on the axle will cause it, and all metal axles for 5 blocks connected to it, to fuse back together. This will repair them by 100 durability/s but increase their resistance for half a minute by 5.  
 
-If it's a slime or a dust, such as redstone, slime, or netherrack, you can simply add on more material. Drop more material on, and it will fuse into the rest of the axle, fully restoring it.  
+If it's a dust, such as redstone, or netherrack, you can simply add on more material. Drop more material on, and it will fuse into the rest of the axle, fully restoring it.  
 
 Stone-type materials, such as flint, quartz, or obsidian, are also restored by optics. Focus a green or blue-frequency heat laser on such an axle, and it will start to soften a little bit, making it nearly impossible to transfer energy through it. However, it will repair at 10 durability/s during this time.  
 
