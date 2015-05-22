@@ -27,7 +27,7 @@ The **Influence** Lens will make the laser push items and entities without damag
 The **Weight** Lens will make the laser strike anything it hits with slowness, or make any block it hits that's above air fall.  
 The **Paintslinger** Lens will block all light not of its color, allowing you to filter light without burning lenses.   
 The **Kindle** Lens will shift the laser to infrared.  
-The **Force** Lens will make the lens push blocks it hits that can be moved with a piston. The maximum range for this is 24 blocks from the prism. 
+The **Force** Lens will make the lens push blocks it hits that can be moved with a piston. The maximum range for this is 24 blocks from the prism.  
 The **Flash** Lens will make the laser cast light where it hits.  
 The **Warp** Lens will make the laser use Force Relays as methods of transportation; it will teleport, similar to a Warp beam, from the force relay to the target block.  
 ## The Age of Electromagnetics ##
