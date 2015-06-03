@@ -1,4 +1,5 @@
 In Hard Mode, axles are suddenly a challenge. You can't just plonk down an axle and expect it to work; you have to give it proper care. Axles can be good or bad for the situation, and you've got to think carefully about every placement.
+In other words... The Flow has been blocked.
 
 # Axles #
 ## Natural Axles ##
